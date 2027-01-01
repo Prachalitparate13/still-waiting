@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Still Waiting</title>
+<meta name="description" content="Promise a few ringgit to a rescue pet. You only pay if they still have no home.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='15' fill='%23135e52'/><circle cx='16' cy='16' r='6' fill='%23ffb629'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<p class="notice">Contest entry for PetFinder.my AI Fur Good, not an official PetFinder.my service. Pets are made up and payments are simulated.</p>
+<header>
+  <h1>Still Waiting</h1>
+  <nav aria-label="Sections">
+    <button data-tab="donate" aria-pressed="true">Help a pet</button>
+    <button data-tab="rescue" aria-pressed="false">For rescuers</button>
+  </nav>
+  <div class="clock"><span id="day"></span><button id="skip">Skip to next check-in</button><button id="reset">Start over</button></div>
+</header>
+<p id="status" role="status" hidden></p>
+<main id="donate">
+  <section class="intro">
+    <h2>Pay only if they’re still waiting.</h2>
+    <p>Promise a few ringgit to a pet. If they find a home before the check-in, you pay nothing. If they’re still waiting, your promise pays for their next month.</p>
+  </section>
+  <div class="columns">
+    <section aria-label="Pets" id="pets"></section>
+    <aside aria-labelledby="mine-title"><h2 id="mine-title">Your promises</h2><div id="mine"></div></aside>
+  </div>
+</main>
+<main id="rescue" hidden>
+  <div class="columns">
+    <div>
+      <section aria-labelledby="checks-title"><h2 id="checks-title">Check-ins due</h2><div id="checks"></div></section>
+      <section aria-labelledby="add-title"><h2 id="add-title">List a pet</h2><form id="add"></form></section>
+    </div>
+    <aside>
+      <h2>Estimate for this pet</h2><div id="estimate" aria-live="polite"></div>
+      <h2>Money to expect</h2><div id="cash"></div>
+      <h2>Check-in review</h2><div id="trust"></div>
+    </aside>
+  </div>
+</main>
+<footer>Estimates come from past listings by PetFinder.my. They show patterns, not promises about one pet.</footer>
+<noscript>This app needs JavaScript.</noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>
