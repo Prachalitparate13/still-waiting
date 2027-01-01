@@ -1,0 +1,97 @@
+[
+ {
+  "Type": "Dog",
+  "Age": 24,
+  "Breed1": "Mixed Breed",
+  "Gender": "Male",
+  "MaturitySize": "Medium",
+  "FurLength": "Short",
+  "Vaccinated": "Yes",
+  "Sterilized": "No",
+  "Health": "Healthy",
+  "Fee": 0,
+  "PhotoAmt": 2,
+  "Description": "Friendly stray dog looking for a loving home. Loves children, very loyal!",
+  "expected": [
+   0.90571760149318,
+   0.7311167820494832,
+   0.5607353537120259
+  ]
+ },
+ {
+  "Type": "Cat",
+  "Age": 2,
+  "Breed1": "Siamese",
+  "Gender": "Male",
+  "MaturitySize": "Medium",
+  "FurLength": "Long",
+  "Vaccinated": "Yes",
+  "Sterilized": "No",
+  "Health": "Healthy",
+  "Fee": 0,
+  "PhotoAmt": 8,
+  "Description": "Friendly stray dog looking for a loving home. Loves children, very loyal!",
+  "expected": [
+   0.4810068786615225,
+   0.13786732432057297,
+   0.0145289123519708
+  ]
+ },
+ {
+  "Type": "Dog",
+  "Age": 0,
+  "Breed1": "Mixed Breed",
+  "Gender": "Male",
+  "MaturitySize": "Medium",
+  "FurLength": "Short",
+  "Vaccinated": "Yes",
+  "Sterilized": "No",
+  "Health": "Healthy",
+  "Fee": 350,
+  "PhotoAmt": 0,
+  "Description": "",
+  "expected": [
+   0.7772125221611561,
+   0.568381321563766,
+   0.32613207300673047
+  ]
+ },
+ {
+  "Type": "Dog",
+  "Age": 200,
+  "Breed1": "Very Rare Breed",
+  "Gender": "Male",
+  "MaturitySize": "Medium",
+  "FurLength": "Short",
+  "Vaccinated": "Yes",
+  "Sterilized": "No",
+  "Health": "Serious Injury",
+  "Fee": 0,
+  "PhotoAmt": 2,
+  "Description": "Friendly stray dog looking for a loving home. Loves children, very loyal!",
+  "expected": [
+   0.950378854695366,
+   0.7347183252368442,
+   0.3084784313594265
+  ]
+ },
+ {
+  "Type": "Dog",
+  "Age": 24,
+  "Breed1": "Mixed Breed",
+  "Gender": "Male",
+  "MaturitySize": "Medium",
+  "FurLength": "Short",
+  "Vaccinated": "Yes",
+  "Sterilized": "No",
+  "Health": "Healthy",
+  "Fee": 0,
+  "PhotoAmt": 2,
+  "Description": "Kucing comel!! caf\u00e9 \ud83d\udc31 012-3456789 PLEASE help help HELP\n\nvaccinated & dewormed",
+  "expected": [
+   0.90571760149318,
+   0.7311167820494832,
+   0.5607353537120259
+  ]
+ }
+]
